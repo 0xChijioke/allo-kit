@@ -5,10 +5,10 @@
   "scripts": {
     "codegen": "ponder codegen",
     "db": "ponder db",
-    "dev": "ponder dev",
+    "dev": "node init && ponder dev",
     "lint": "eslint .",
     "serve": "ponder serve",
-    "start": "ponder start --schema ponder.schema.ts",
+    "start": "node init && ponder start --schema ponder.schema.ts",
     "typecheck": "tsc"
   },
   "dependencies": {
